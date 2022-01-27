@@ -1,6 +1,6 @@
 Welcome to the SOEN 341 Wiki!
 
-Meeting #1 - January 26, 2022
+### Meeting #1 - January 26, 2022
 
 Main purpose of this meeting was to share our ideas and to see what direction we would like to take the project. We discussed possible languages and frameworks which interests us, but they are still to be determined. 
 
