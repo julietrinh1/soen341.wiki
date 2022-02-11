@@ -13,3 +13,9 @@ We also created a discord channel in order to communicate with each other.
 1:40pm to 2pm
 
 We laid out the languages and framework that we could use to do our project. After our discussion, we concluded that we would be using React.js for front end as it is one of the most demanded framework on the market. As a challenge, everyone decided to use node.js and make our whole application with javascript. MySQL would be used for the database. Julie, William and Jasmit would be more focused on the front end whereas Mohammad, Kevin and Adam would work more on the backend. 
+
+### Meeting #3 - February 2, 2022
+1:30pm to 2pm
+
+We assigned user stories to each group, making sure everyone understood their role and the tasks they would have to do. The design of the website was also discussed, and agreed upon making it simple and minimalistic. 
+Plan for sprint 2
