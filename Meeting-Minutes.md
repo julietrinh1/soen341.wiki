@@ -31,3 +31,8 @@ We had a quick meeting to discuss about the logo and products we would be sellin
 We gathered to discuss the progress of the front-end part of the project. We revised the requirements for sprint 2, and laid out what needed to be done. After that, we assigned a team for the product category filter (Jasmit and William), one for the product cart (Kevin and Adam), while Julie works on the homepage. As for Mohammad, he would be our point of reference with regards to the current code we have at hand. 
 
 Later, we talked about the database-related tasks, and concluded in opting for MongoDB (instead of MySQL), as Mohammad is more familiar with it. In the same line of discussion, we also talked about possibly using an XML file in the back-end to keep track of product entries for the cart. Finally, we concluded the meeting by getting set-up with MongoDB through Mohammad's help, and agreed to meet again before the upcoming sprint due date.
+
+### Meeting #6 - February 17, 2022
+9:14pm to 10:02pm
+
+We met to reconvene and discuss about the finished parts of the product-related core feature. After that, we went over our formatting of issues within our repository, and fixed the irregularities behind the descriptions. New user stories and tasks for sprint 3 were made, and completed ones were closed. When all of that was done, some stayed to help out and fix problematic code that some members had difficulty solving. 
