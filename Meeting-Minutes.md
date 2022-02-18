@@ -20,7 +20,12 @@ We laid out the languages and framework that we could use to do our project. Aft
 We assigned user stories to each group, making sure everyone understood their role and the tasks they would have to do. The design of the website was also discussed, and agreed upon making it simple and minimalistic. 
 Plan for sprint 2
 
-### Meeting #4 - February 15, 2022
+### Meeting #4 - February 5, 2022
+3pm to 3:15pm
+
+We had a quick meeting to discuss about the logo and products we would be selling. Upon discussion, our brand name would be logo, and we would be selling clothes such as pants, shirts and shoes.
+
+### Meeting #5 - February 15, 2022
 9:18pm to 10:06pm
 
 We gathered to discuss the progress of the front-end part of the project. We revised the requirements for sprint 2, and laid out what needed to be done. After that, we assigned a team for the product category filter (Jasmit and William), one for the product cart (Kevin and Adam), while Julie works on the homepage. As for Mohammad, he would be our point of reference with regards to the current code we have at hand. 
