@@ -36,3 +36,9 @@ Later, we talked about the database-related tasks, and concluded in opting for M
 9:14pm to 10:02pm
 
 We met to reconvene and discuss about the finished parts of the product-related core feature. After that, we went over our formatting of issues within our repository, and fixed the irregularities behind the descriptions. New user stories and tasks for sprint 3 were made, and completed ones were closed. When all of that was done, some stayed to help out and fix problematic code that some members had difficulty solving. 
+
+### Meeting #7 - February 28, 2022
+2pm to 2:20pm
+
+The fourth core feature was discussed during this meeting. Three options were considered: -The search bar -Recommendation system -Comment system
+Everyone did some research on their side and a voting was made. The majority voted for the search bar. 
