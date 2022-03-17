@@ -42,3 +42,8 @@ We met to reconvene and discuss about the finished parts of the product-related 
 
 The fourth core feature was discussed during this meeting. Three options were considered: -The search bar -Recommendation system -Comment system
 Everyone did some research on their side and a voting was made. The majority voted for the search bar. 
+
+### Meeting #8 - March 4 , 2022
+4:40pm to 5:00pm
+
+We met to discuss about how the cart page would look like. We had to discuss about what we were missing from sprint 2 and we looked at what we had to do remaining for sprint 3. In general, Mohammad, Jaz and Kevin would look into the cart while Julie, William and Adam will work on the other parts of sprint 3 such as the block diagram and completing the github tasks. 
