@@ -47,3 +47,8 @@ Everyone did some research on their side and a voting was made. The majority vot
 4:40pm to 5:00pm
 
 We met to discuss about how the cart page would look like. We had to discuss about what we were missing from sprint 2 and we looked at what we had to do remaining for sprint 3. In general, Mohammad, Jaz and Kevin would look into the cart while Julie, William and Adam will work on the other parts of sprint 3 such as the block diagram and completing the github tasks. 
+
+### Meeting #9 - March 11 , 2022
+4:00pm to 4:20pm
+
+We met to all look at the work that has been done so far. Mohammad displayed on his screen the cart page that was made and the modifications that still had to be done before pushing it. A quick demo was made. Everyone gave their opinion and taken into account. 
