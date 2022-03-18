@@ -52,3 +52,8 @@ We met to discuss about how the cart page would look like. We had to discuss abo
 4:00pm to 4:20pm
 
 We met to all look at the work that has been done so far. Mohammad displayed on his screen the cart page that was made and the modifications that still had to be done before pushing it. A quick demo was made. Everyone gave their opinion and taken into account. 
+
+### Meeting #9 - March 11 , 2022
+7:00pm to 7:20pm
+
+We met to review the requirements for sprint 3. We all took a look at the github and our ecommerce and verified that we had everything. Adam was still working on the block diagram. 
