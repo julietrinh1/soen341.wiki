@@ -57,3 +57,8 @@ We met to all look at the work that has been done so far. Mohammad displayed on 
 7:00pm to 7:20pm
 
 We met to review the requirements for sprint 3. We all took a look at the github and our ecommerce and verified that we had everything. Adam was still working on the block diagram. 
+
+### Meeting #11 - March 26 , 2022
+6:00pm to 6:20pm
+
+We met to look at the requirements of sprint 4 and to discuss about how we would proceed. We all have to search on how to do testing. 
