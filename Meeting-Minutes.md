@@ -62,3 +62,14 @@ We met to review the requirements for sprint 3. We all took a look at the github
 6:00pm to 6:20pm
 
 We met to look at the requirements of sprint 4 and to discuss about how we would proceed. We all have to search on how to do testing. 
+
+### Meeting #12 - March 31 , 2022
+7:00pm to 8:00pm
+
+We met to build the powerpoint together and make sure everyone was on the same page. 
+
+We met to make the 
+### Meeting #13 - March 7 , 2022
+6:00pm to 6:20pm
+
+We met to split the oral presentation parts. Everyone is doing 1 or 2 pages and recording for each slides. William will be merging and finishing up the combination of the whole presentation. 
